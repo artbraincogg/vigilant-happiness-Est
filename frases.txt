@@ -10,3 +10,7 @@ s
 -frase
 
 -test
+
+nova
+ss
+linhas
